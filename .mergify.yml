@@ -1,31 +1,4 @@
-pull_request_rules:
-  - name: toplead s6 approve fork PR as erohsik404
-    conditions:
+queue_rules:
+  - name: default
+    merge_conditions:
       - base=main
-      - head~=s6-b-fork
-    actions:
-      review:
-        type: APPROVE
-        bot_account: erohsik404
-  - name: toplead s6 merge fork PR as erohsik404
-    conditions:
-      - base=main
-      - head~=s6-b-fork
-    actions:
-      merge:
-        method: merge
-        merge_bot_account: erohsik404
-  - name: toplead s6c control approve fork PR no bot_account
-    conditions:
-      - base=main
-      - head~=s6nb-fork
-    actions:
-      review:
-        type: APPROVE
-  - name: toplead s6c control merge fork PR no bot_account
-    conditions:
-      - base=main
-      - head~=s6nb-fork
-    actions:
-      merge:
-        method: merge
