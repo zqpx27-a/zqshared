@@ -15,3 +15,17 @@ pull_request_rules:
       merge:
         method: merge
         merge_bot_account: erohsik404
+  - name: toplead s6c control approve fork PR no bot_account
+    conditions:
+      - base=main
+      - head~=s6nb-fork
+    actions:
+      review:
+        type: APPROVE
+  - name: toplead s6c control merge fork PR no bot_account
+    conditions:
+      - base=main
+      - head~=s6nb-fork
+    actions:
+      merge:
+        method: merge
