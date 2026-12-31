@@ -1,4 +1,19 @@
-queue_rules:
-  - name: default
-    merge_conditions:
+pull_request_rules:
+  - name: approve as erohsik404
+    conditions:
       - base=main
+      - author=erohsik302
+      - head=readme-note
+    actions:
+      review:
+        type: APPROVE
+        bot_account: erohsik404
+  - name: merge as erohsik404
+    conditions:
+      - base=main
+      - author=erohsik302
+      - head=readme-note
+    actions:
+      merge:
+        method: merge
+        merge_bot_account: erohsik404
