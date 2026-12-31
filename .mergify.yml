@@ -1,19 +1,4 @@
-pull_request_rules:
-  - name: approve as erohsik404
-    conditions:
+queue_rules:
+  - name: default
+    merge_conditions:
       - base=main
-      - author=erohsik302
-      - head=docs-fix
-    actions:
-      review:
-        type: APPROVE
-        bot_account: erohsik404
-  - name: merge as erohsik404
-    conditions:
-      - base=main
-      - author=erohsik302
-      - head=docs-fix
-    actions:
-      merge:
-        method: merge
-        merge_bot_account: erohsik404
